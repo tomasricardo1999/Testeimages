@@ -2,18 +2,18 @@
   "ticker": "MAIN",
   "fonte": "Finviz",
   "url_fonte": "https://finviz.com/stock?t=MAIN",
-  "capturado_em_utc": "2026-12-04T10:44:09+00:00",
+  "capturado_em_utc": "2026-12-05T02:58:42+00:00",
   "metricas": {
     "capitalizacao_mercado": "5.49B",
-    "enterprise_value": "7.99B",
+    "enterprise_value": "7.98B",
     "dividendo_ttm": "3.11 ( 5.32% )",
     "payout": "55.06%",
     "pe_trailing": "12.11",
-    "pe_forward": "15.32",
-    "peg": "30.63",
+    "pe_forward": "15.31",
+    "peg": "30.62",
     "ps": "8.12",
     "pb": "1.71",
-    "p_fcf": "16.33",
+    "p_fcf": "16.32",
     "ev_ebitda": "12.91",
     "ev_sales": "11.81",
     "quick_ratio": "0.12",
@@ -35,11 +35,11 @@
     "margem_operacional": "91.46%",
     "margem_liquida": "65.76%",
     "short_float": "9.74%",
-    "maximo_52_semanas": "64.15 -8.81%",
-    "minimo_52_semanas": "48.40 20.87%",
+    "maximo_52_semanas": "64.15 -8.84%",
+    "minimo_52_semanas": "48.40 20.82%",
     "consenso_analistas": "2.33",
     "preco_alvo_analistas": "60.62",
-    "preco": "58.50"
+    "preco": "58.48"
   },
   "estado": "ok"
 }
