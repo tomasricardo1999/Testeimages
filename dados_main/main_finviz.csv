@@ -1,37 +1,37 @@
 ﻿Indicador,Valor,Fonte,Capturado em UTC
-capitalizacao_mercado,5.48B,Finviz,2026-12-22T02:47:38+00:00
-enterprise_value,7.98B,Finviz,2026-12-22T02:47:38+00:00
-dividendo_ttm,3.41 ( 5.84% ),Finviz,2026-12-22T02:47:38+00:00
-payout,55.06%,Finviz,2026-12-22T02:47:38+00:00
-pe_trailing,12.09,Finviz,2026-12-22T02:47:38+00:00
-pe_forward,15.27,Finviz,2026-12-22T02:47:38+00:00
-peg,30.55,Finviz,2026-12-22T02:47:38+00:00
-ps,8.10,Finviz,2026-12-22T02:47:38+00:00
-pb,1.71,Finviz,2026-12-22T02:47:38+00:00
-p_fcf,16.30,Finviz,2026-12-22T02:47:38+00:00
-ev_ebitda,12.90,Finviz,2026-12-22T02:47:38+00:00
-ev_sales,11.80,Finviz,2026-12-22T02:47:38+00:00
-quick_ratio,0.12,Finviz,2026-12-22T02:47:38+00:00
-current_ratio,0.12,Finviz,2026-12-22T02:47:38+00:00
-divida_capital_proprio,0.81,Finviz,2026-12-22T02:47:38+00:00
-divida_longo_prazo_capital_proprio,0.44,Finviz,2026-12-22T02:47:38+00:00
-eps_ttm,4.83,Finviz,2026-12-22T02:47:38+00:00
-eps_proximo_ano,3.82,Finviz,2026-12-22T02:47:38+00:00
-crescimento_eps_ano_atual,-6.07%,Finviz,2026-12-22T02:47:38+00:00
-crescimento_eps_proximo_ano,3.05%,Finviz,2026-12-22T02:47:38+00:00
-crescimento_eps_5_anos,0.50%,Finviz,2026-12-22T02:47:38+00:00
-crescimento_eps_ttm,-19.91%,Finviz,2026-12-22T02:47:38+00:00
-crescimento_vendas_ttm,9.62%,Finviz,2026-12-22T02:47:38+00:00
-crescimento_vendas_trimestre,-4.49%,Finviz,2026-12-22T02:47:38+00:00
-roa,7.85%,Finviz,2026-12-22T02:47:38+00:00
-roe,14.48%,Finviz,2026-12-22T02:47:38+00:00
-roic,9.65%,Finviz,2026-12-22T02:47:38+00:00
-margem_bruta,100.00%,Finviz,2026-12-22T02:47:38+00:00
-margem_operacional,91.46%,Finviz,2026-12-22T02:47:38+00:00
-margem_liquida,65.76%,Finviz,2026-12-22T02:47:38+00:00
-short_float,9.48%,Finviz,2026-12-22T02:47:38+00:00
-maximo_52_semanas,63.81 -8.48%,Finviz,2026-12-22T02:47:38+00:00
-minimo_52_semanas,48.15 21.30%,Finviz,2026-12-22T02:47:38+00:00
-consenso_analistas,2.25,Finviz,2026-12-22T02:47:38+00:00
-preco_alvo_analistas,60.71,Finviz,2026-12-22T02:47:38+00:00
-preco,58.40,Finviz,2026-12-22T02:47:38+00:00
+capitalizacao_mercado,5.52B,Finviz,2026-12-23T01:32:18+00:00
+enterprise_value,8.02B,Finviz,2026-12-23T01:32:18+00:00
+dividendo_ttm,3.11 ( 5.28% ),Finviz,2026-12-23T01:32:18+00:00
+payout,55.06%,Finviz,2026-12-23T01:32:18+00:00
+pe_trailing,12.17,Finviz,2026-12-23T01:32:18+00:00
+pe_forward,15.38,Finviz,2026-12-23T01:32:18+00:00
+peg,30.76,Finviz,2026-12-23T01:32:18+00:00
+ps,8.16,Finviz,2026-12-23T01:32:18+00:00
+pb,1.72,Finviz,2026-12-23T01:32:18+00:00
+p_fcf,16.41,Finviz,2026-12-23T01:32:18+00:00
+ev_ebitda,12.96,Finviz,2026-12-23T01:32:18+00:00
+ev_sales,11.85,Finviz,2026-12-23T01:32:18+00:00
+quick_ratio,0.12,Finviz,2026-12-23T01:32:18+00:00
+current_ratio,0.12,Finviz,2026-12-23T01:32:18+00:00
+divida_capital_proprio,0.81,Finviz,2026-12-23T01:32:18+00:00
+divida_longo_prazo_capital_proprio,0.44,Finviz,2026-12-23T01:32:18+00:00
+eps_ttm,4.83,Finviz,2026-12-23T01:32:18+00:00
+eps_proximo_ano,3.82,Finviz,2026-12-23T01:32:18+00:00
+crescimento_eps_ano_atual,-6.07%,Finviz,2026-12-23T01:32:18+00:00
+crescimento_eps_proximo_ano,3.05%,Finviz,2026-12-23T01:32:18+00:00
+crescimento_eps_5_anos,0.50%,Finviz,2026-12-23T01:32:18+00:00
+crescimento_eps_ttm,-19.91%,Finviz,2026-12-23T01:32:18+00:00
+crescimento_vendas_ttm,9.62%,Finviz,2026-12-23T01:32:18+00:00
+crescimento_vendas_trimestre,-4.49%,Finviz,2026-12-23T01:32:18+00:00
+roa,7.85%,Finviz,2026-12-23T01:32:18+00:00
+roe,14.48%,Finviz,2026-12-23T01:32:18+00:00
+roic,9.65%,Finviz,2026-12-23T01:32:18+00:00
+margem_bruta,100.00%,Finviz,2026-12-23T01:32:18+00:00
+margem_operacional,91.46%,Finviz,2026-12-23T01:32:18+00:00
+margem_liquida,65.76%,Finviz,2026-12-23T01:32:18+00:00
+short_float,9.48%,Finviz,2026-12-23T01:32:18+00:00
+maximo_52_semanas,63.81 -7.84%,Finviz,2026-12-23T01:32:18+00:00
+minimo_52_semanas,48.15 22.15%,Finviz,2026-12-23T01:32:18+00:00
+consenso_analistas,2.25,Finviz,2026-12-23T01:32:18+00:00
+preco_alvo_analistas,60.71,Finviz,2026-12-23T01:32:18+00:00
+preco,58.81,Finviz,2026-12-23T01:32:18+00:00
