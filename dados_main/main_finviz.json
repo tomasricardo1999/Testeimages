@@ -2,7 +2,7 @@
   "ticker": "MAIN",
   "fonte": "Finviz",
   "url_fonte": "https://finviz.com/stock?t=MAIN",
-  "capturado_em_utc": "2027-01-01T01:58:33+00:00",
+  "capturado_em_utc": "2027-01-02T02:06:25+00:00",
   "metricas": {
     "capitalizacao_mercado": "5.64B",
     "enterprise_value": "8.14B",
